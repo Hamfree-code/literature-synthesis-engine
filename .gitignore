@@ -81,3 +81,6 @@ gen_pdfs.py
 # Generated documentation artefacts
 package/
 docs/FILE_TREE.txt
+
+# Mapeo manual de cita previa (capturas de navegación)
+mapeo/
