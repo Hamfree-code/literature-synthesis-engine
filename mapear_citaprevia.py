@@ -431,7 +431,9 @@ async def recorrido(oc: Ocultador, url: str) -> None:
         try:
             await page.goto(url, wait_until="domcontentloaded", timeout=60_000)
         except Exception as e:
-            print(f"\nLa página inicial no cargó bien ({type(e).__name__}). "
+            codigo = re.search(r"net::\w+", str(e))
+            print(f"\nLa página inicial no cargó bien "
+                  f"({codigo[0] if codigo else type(e).__name__}). "
                   "Puedes escribir la dirección tú en el navegador.")
 
         print("""
